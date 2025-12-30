@@ -1,0 +1,7 @@
+{
+  "name": "Dry Mega Hair",
+  "description": "Um site moderno e profissional para especialistas em Mega Hair, focado em conversão e agendamentos via WhatsApp.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
